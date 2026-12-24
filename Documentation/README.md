@@ -17,6 +17,7 @@ Missing citations are marked explicitly; a general mapping source is not present
 
 ## Capabilities
 
+- [Apple Reference Image](capabilities/AppleReferenceImage.md)
 - [Dynamic Island](capabilities/DynamicIsland.md)
 - [5G](capabilities/FiveG.md)
 - [MagSafe](capabilities/MagSafe.md)

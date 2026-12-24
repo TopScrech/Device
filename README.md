@@ -50,7 +50,10 @@ Legacy b/g devices use `"802.11b/g"`
 The value describes catalogue support, without reporting live connection speeds, negotiated standards or regional band availability
 See the [Wi-Fi specification record](Documentation/connectivity/WiFi.md) for model values and sources
 
-Capabilities include `.magSafe`, `.wirelessCharging`, `.fiveG` and `.dynamicIsland`
+Capabilities include `.magSafe`, `.wirelessCharging`, `.fiveG`, `.dynamicIsland` and `.appleReferenceImage`
+
+`.appleReferenceImage` means the device can capture Apple Reference Images, without reflecting regional availability or support for viewing them
+See the [Apple Reference Image specification record](Documentation/capabilities/AppleReferenceImage.md) for model values and sources
 
 `.magSafe` means built-in iPhone magnetic wireless charging — Mac MagSafe power connectors and accessory attachment detection are outside its scope
 

@@ -2,6 +2,10 @@ public enum Capability: Hashable, Sendable {
     /// A dedicated LiDAR scanner, not a TrueDepth camera or a proximity sensor
     case lidar
 
+    /// Captures signed sensor data for Apple Reference Image using the Main camera
+    /// Describes capture hardware, not regional availability or support for viewing reference images
+    case appleReferenceImage
+
     /// Rounded corners of the active pixel display, not the enclosure or cover glass
     case roundedDisplayCorners
 

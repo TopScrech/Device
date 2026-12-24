@@ -31,6 +31,22 @@ func lacksDynamicIsland(identifier: String) {
     #expect(!Device(identifier: identifier).has(.dynamicIsland))
 }
 
+@Test
+func onlyIPhone18ProModelsCaptureReferenceImages() {
+    let names = Device.all.filter { $0.capabilities.contains(.appleReferenceImage) }.map(\.name)
+    #expect(Set(names) == ["iPhone 18 Pro", "iPhone 18 Pro Max"])
+}
+
+@Test(arguments: ["iPhone19,2", "iPhone19,3", "iPhone19,7", "A3472", "A3718"])
+func capturesReferenceImages(identifier: String) {
+    #expect(Device(identifier: identifier).has(.appleReferenceImage))
+}
+
+@Test(arguments: ["iPhone18,1", "iPhone18,2", "iPhone19,4", "A3447", "iPad17,4"])
+func doesNotCaptureReferenceImages(identifier: String) {
+    #expect(!Device(identifier: identifier).has(.appleReferenceImage))
+}
+
 @Test(arguments: [
     ("iPad13,4", "iPad13,6"), ("iPad13,5", "iPad13,7"),
     ("iPad13,8", "iPad13,10"), ("iPad13,9", "iPad13,11"),
