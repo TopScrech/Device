@@ -50,6 +50,17 @@ Legacy b/g devices use `"802.11b/g"`
 The value describes catalogue support, without reporting live connection speeds, negotiated standards or regional band availability
 See the [Wi-Fi specification record](Documentation/connectivity/WiFi.md) for model values and sources
 
+`cameraHDR` returns the photo HDR generations Apple advertises for the rear and front cameras
+
+```swift
+let phone = Device(identifier: "iPhone12,8") // iPhone SE (2nd generation)
+phone.cameraHDR?.rear?.name // "Next-generation Smart HDR"
+phone.cameraHDR?.front?.name // "Auto HDR"
+```
+
+Unknown devices and cameras without a listed photo HDR feature return `nil` — HDR video support is not included
+See the [photo HDR specification record](Documentation/camera/PhotoHDR.md) for model values and sources
+
 Capabilities include `.magSafe`, `.wirelessCharging`, `.fiveG`, `.dynamicIsland` and `.appleReferenceImage`
 
 `.appleReferenceImage` means the device can capture Apple Reference Images, without reflecting regional availability or support for viewing them

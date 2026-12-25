@@ -15,6 +15,10 @@ Missing citations are marked explicitly; a general mapping source is not present
 - [Battery energy](battery/Energy.md)
 - [Nominal voltage](battery/Voltage.md)
 
+## Camera
+
+- [Photo HDR](camera/PhotoHDR.md)
+
 ## Capabilities
 
 - [Apple Reference Image](capabilities/AppleReferenceImage.md)

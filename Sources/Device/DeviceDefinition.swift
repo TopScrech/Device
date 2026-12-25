@@ -21,6 +21,8 @@ public struct DeviceDefinition: Hashable, Sendable {
     public let bluetoothVersion: String?
     /// Maximum advertised Wi-Fi generation and IEEE standard, not a live connection
     public let wifiVersion: String?
+    /// Advertised photo HDR generations, nil when not mapped
+    public let cameraHDR: CameraHDR?
     public let cpu: CPU?
     /// Neural Engine cores by nominal storage capacity in GB
     public let neuralEngineCoresByStorage: [Int: Int]
@@ -46,6 +48,7 @@ public struct DeviceDefinition: Hashable, Sendable {
         displays: [DeviceDisplay]? = nil,
         dockConnector: DockConnector,
         wifiVersion: String? = nil,
+        cameraHDR: CameraHDR? = nil,
         voltage: String? = nil,
         waterResistance: String? = nil,
         waterResistanceDescription: String? = nil,
@@ -77,6 +80,7 @@ public struct DeviceDefinition: Hashable, Sendable {
         self.dockConnector = dockConnector
         self.bluetoothVersion = bluetoothVersion
         self.wifiVersion = wifiVersion
+        self.cameraHDR = cameraHDR
     }
 
     /// Resolves a known A-model, or returns a shared capacity when no variant is needed
