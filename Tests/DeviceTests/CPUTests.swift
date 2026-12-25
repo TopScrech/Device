@@ -51,3 +51,13 @@ import Device
     #expect(CPU.m1.neuralEngineTOPS == "11")
     #expect(CPU.m1Ultra.neuralEngineCores == nil)
 }
+
+@Test func transistorCountsMarkEstimatesConsistently() {
+    #expect(CPU.a17Pro.transistorCount == "19 billion")
+    #expect(CPU.a18Pro.transistorCount == "~20 billion est.")
+    #expect(CPU.s11.transistorCount == nil)
+
+    for count in CPU.allCases.compactMap(\.transistorCount) {
+        #expect(count.hasPrefix("~") == count.hasSuffix(" est."))
+    }
+}

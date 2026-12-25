@@ -121,6 +121,7 @@ Device.current.cpu?.description
 Device.current.cpu?.maxClockSpeed
 Device.current.cpu?.instructionSet
 Device.current.cpu?.techNode
+Device.current.cpu?.transistorCount // e.g. "19 billion" or "~20 billion est."
 Device.current.cpu?.memoryType
 Device.current.cpu?.neuralEngineTOPS
 Device.current.cpu?.neuralEngineCores

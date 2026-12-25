@@ -44,6 +44,7 @@ Missing citations are marked explicitly; a general mapping source is not present
 - [Device Neural Engine configurations](cpu/NeuralEngineConfigurations.md)
 - [Neural Engine throughput](cpu/NeuralEngineTOPS.md)
 - [Manufacturing process](cpu/TechNode.md)
+- [Transistor count](cpu/TransistorCount.md)
 
 ## Dates
 
