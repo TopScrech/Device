@@ -959,7 +959,8 @@ extension Device {
             waterResistanceDescription: "Up to 30 minutes and 6m deep",
             bluetoothVersion: "6.0",
             batteryCapacity: .init(milliampHours: 4056),
-            eSIMOnlyModelNumbers: ["A3472", "A3713"]
+            eSIMOnlyModelNumbers: ["A3472", "A3713"],
+            neuralEngineCoreCount: 32
         ),
         .init(
             name: "iPhone 18 Pro Max",
@@ -977,7 +978,8 @@ extension Device {
             waterResistanceDescription: "Up to 30 minutes and 6m deep",
             bluetoothVersion: "6.0",
             batteryCapacity: .init(milliampHours: 5391),
-            eSIMOnlyModelNumbers: ["A3473", "A3716"]
+            eSIMOnlyModelNumbers: ["A3473", "A3716"],
+            neuralEngineCoreCount: 32
         ),
         .init(
             name: "iPhone Duo",
@@ -997,7 +999,8 @@ extension Device {
             waterResistanceDescription: "Up to 30 minutes and 6m deep",
             bluetoothVersion: "6.0",
             batteryCapacity: .init(batteryMilliampHours: [2962, 1921], batteryWattHours: [11.567, 7.506]),
-            eSIMOnlyModelNumbers: ["A3447", "A3719", "A3720", "A3721"]
+            eSIMOnlyModelNumbers: ["A3447", "A3719", "A3720", "A3721"],
+            neuralEngineCoreCount: 32
         )
     ]
 }

@@ -24,8 +24,12 @@ public struct DeviceDefinition: Hashable, Sendable {
     /// Advertised photo HDR generations, nil when not mapped
     public let cameraHDR: CameraHDR?
     public let cpu: CPU?
+    /// Neural Engine cores of this model when its chip ships in several configurations
+    public let neuralEngineCoreCount: Int?
     /// Neural Engine cores by nominal storage capacity in GB
     public let neuralEngineCoresByStorage: [Int: Int]
+    /// Neural Engine cores by CPU core count, identifies the configuration of the running device
+    public let neuralEngineCoresByCPUCores: [Int: Int]
     /// Nominal catalogue voltage text, not a live reading
     public let voltage: String?
     /// Built-in pixel displays, empty when inapplicable and nil when not catalogued
@@ -57,14 +61,18 @@ public struct DeviceDefinition: Hashable, Sendable {
         eSIMOnlyBatteryCapacity: BatteryCapacity? = nil,
         eSIMOnlyModelNumbers: Set<String>? = nil,
         batteryCapacityOverrides: [String: BatteryCapacity] = [:],
-        neuralEngineCoresByStorage: [Int: Int] = [:]
+        neuralEngineCoreCount: Int? = nil,
+        neuralEngineCoresByStorage: [Int: Int] = [:],
+        neuralEngineCoresByCPUCores: [Int: Int] = [:]
     ) {
         self.waterResistance = waterResistance
         self.waterResistanceDescription = waterResistanceDescription
         self.voltage = voltage
         precondition(neuralEngineCoresByStorage.allSatisfy { $0.key > 0 && $0.value > 0 })
         self.cpu = cpu
+        self.neuralEngineCoreCount = neuralEngineCoreCount
         self.neuralEngineCoresByStorage = neuralEngineCoresByStorage
+        self.neuralEngineCoresByCPUCores = neuralEngineCoresByCPUCores
         self.modelNumbers = modelNumbers
         self.batteryCapacity = batteryCapacity
         self.eSIMOnlyBatteryCapacity = eSIMOnlyBatteryCapacity

@@ -1,5 +1,5 @@
 import Testing
-import Device
+@testable import Device
 
 @Test(arguments: ["iPad19,1", "iPad19,2", "A3595", "A3596", "A3597"])
 func resolvesIPadMiniA20Pro(_ identifier: String) {
@@ -30,6 +30,18 @@ func resolvesIPadMiniA20Pro(_ identifier: String) {
     #expect(device.neuralEngineCores(storageGigabytes: 1024) == nil)
     #expect(Device(identifier: "iPad16,1").neuralEngineCores() == "16")
     #expect(Device(identifier: "unknown").neuralEngineCores() == nil)
+}
+
+@Test func resolvesNeuralEngineFromCPUCores() {
+    let device = Device(identifier: "iPad19,1")
+    #expect(device.neuralEngineCores(cpuCores: 5) == "16")
+    #expect(device.neuralEngineCores(cpuCores: 6) == "32")
+    #expect(device.neuralEngineCores(cpuCores: 10) == nil)
+}
+
+@Test(arguments: ["iPhone19,2", "iPhone19,3", "iPhone19,7", "iPhone19,4"])
+func resolvesIPhoneA20ProNeuralEngine(_ identifier: String) {
+    #expect(Device(identifier: identifier).neuralEngineCores() == "32")
 }
 
 @Test func distinguishesMiniConnectivityAndBatteryVariants() {

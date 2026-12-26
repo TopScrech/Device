@@ -135,7 +135,7 @@ Device.current.cpu?.techNode
 Device.current.cpu?.transistorCount // e.g. "19 billion" or "~20 billion est."
 Device.current.cpu?.memoryType
 Device.current.cpu?.neuralEngineTOPS
-Device.current.cpu?.neuralEngineCores
+Device.current.neuralEngineCores() // Exact count for the running device
 Device.current.cpu?.l1DataCache
 Device.current.cpu?.l1InstructionCache
 Device.current.cpu?.l2Cache

@@ -896,7 +896,8 @@ extension Device {
                 "A3595": .init(milliampHours: 4900, wattHours: 18.9),
                 "A3596": .init(milliampHours: 4900, wattHours: 18.9)
             ],
-            neuralEngineCoresByStorage: [128: 16, 256: 16, 512: 32]
+            neuralEngineCoresByStorage: [128: 16, 256: 16, 512: 32],
+            neuralEngineCoresByCPUCores: [5: 16, 6: 32]
         )
     ]
 }
