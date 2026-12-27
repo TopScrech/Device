@@ -136,7 +136,8 @@ Device.current.cpu?.transistorCount // e.g. "19 billion" or "~20 billion est."
 Device.current.cpu?.memoryType
 Device.current.cpu?.neuralEngineTOPS
 Device.current.neuralEngineCores() // Exact count for the running device
-Device.current.neuralAcceleratorCount // GPU Neural Accelerators, one per GPU core
+Device.current.cpu?.hasNeuralAccelerators // Built into every GPU core, separate from the Neural Engine
+Device.current.gpuCoreCount // nil when not catalogued
 Device.current.cpu?.l1DataCache
 Device.current.cpu?.l1InstructionCache
 Device.current.cpu?.l2Cache

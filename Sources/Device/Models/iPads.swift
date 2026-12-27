@@ -803,7 +803,7 @@ extension Device {
             waterResistanceDescription: "None",
             bluetoothVersion: "6.0",
             batteryCapacity: .init(milliampHours: 8160, wattHours: 31.29),
-            neuralAcceleratorCount: 10
+            gpuCoreCount: 10
         ),
         .init(
             name: "iPad Pro 13-inch (M5)",
@@ -826,7 +826,7 @@ extension Device {
             waterResistanceDescription: "None",
             bluetoothVersion: "6.0",
             batteryCapacity: .init(milliampHours: 10290, wattHours: 38.99),
-            neuralAcceleratorCount: 10
+            gpuCoreCount: 10
         ),
         .init(
             name: "iPad Air 11-inch (M4)",
@@ -900,7 +900,7 @@ extension Device {
             ],
             neuralEngineCoresByStorage: [128: 16, 256: 16, 512: 32],
             neuralEngineCoresByCPUCores: [5: 16, 6: 32],
-            neuralAcceleratorCount: 7
+            gpuCoreCount: 7
         )
     ]
 }

@@ -44,6 +44,7 @@ Missing citations are marked explicitly; a general mapping source is not present
 - [L3 cache](cpu/L3Cache.md)
 - [Maximum clock speed](cpu/MaxClockSpeed.md)
 - [Memory type](cpu/MemoryType.md)
+- [GPU core count](cpu/GPUCores.md)
 - [GPU Neural Accelerators](cpu/NeuralAccelerators.md)
 - [Neural Engine core count](cpu/NeuralEngineCores.md)
 - [Device Neural Engine configurations](cpu/NeuralEngineConfigurations.md)

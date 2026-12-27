@@ -43,8 +43,8 @@ public struct Device: Hashable, Sendable {
 
     public var cpu: CPU? { definition?.cpu }
 
-    /// Neural Accelerators built into the GPU, separate from Neural Engine cores
-    public var neuralAcceleratorCount: Int? { definition?.neuralAcceleratorCount }
+    /// GPU cores of this model, nil when not catalogued
+    public var gpuCoreCount: Int? { definition?.gpuCoreCount }
 
     public var name: String? {
         definition?.name
