@@ -678,7 +678,8 @@ extension Device {
             waterResistanceDescription: "None",
             bluetoothVersion: "5.3",
             batteryCapacity: .init(milliampHours: 8160, wattHours: 31.29),
-            gpuCoreCount: 10
+            gpuCoreCount: 10,
+            cpuCoreConfigurations: [.init(performance: 3, efficiency: 6), .init(performance: 4, efficiency: 6)]
         ),
         .init(
             name: "iPad Pro 13-inch (M4)",
@@ -702,7 +703,8 @@ extension Device {
             waterResistanceDescription: "None",
             bluetoothVersion: "5.3",
             batteryCapacity: .init(milliampHours: 10290, wattHours: 38.99),
-            gpuCoreCount: 10
+            gpuCoreCount: 10,
+            cpuCoreConfigurations: [.init(performance: 3, efficiency: 6), .init(performance: 4, efficiency: 6)]
         ),
         .init(
             name: "iPad mini (A17 Pro)",
@@ -794,7 +796,8 @@ extension Device {
             waterResistanceDescription: "None",
             bluetoothVersion: "5.3",
             batteryCapacity: .init(wattHours: 28.93),
-            gpuCoreCount: 4
+            gpuCoreCount: 4,
+            cpuCoreConfigurations: [.init(performance: 2, efficiency: 3)]
         ),
         .init(
             name: "iPad Pro 11-inch (M5)",
@@ -817,7 +820,8 @@ extension Device {
             waterResistanceDescription: "None",
             bluetoothVersion: "6.0",
             batteryCapacity: .init(milliampHours: 8160, wattHours: 31.29),
-            gpuCoreCount: 10
+            gpuCoreCount: 10,
+            cpuCoreConfigurations: [.init(super: 3, efficiency: 6), .init(super: 4, efficiency: 6)]
         ),
         .init(
             name: "iPad Pro 13-inch (M5)",
@@ -840,7 +844,8 @@ extension Device {
             waterResistanceDescription: "None",
             bluetoothVersion: "6.0",
             batteryCapacity: .init(milliampHours: 10290, wattHours: 38.99),
-            gpuCoreCount: 10
+            gpuCoreCount: 10,
+            cpuCoreConfigurations: [.init(super: 3, efficiency: 6), .init(super: 4, efficiency: 6)]
         ),
         .init(
             name: "iPad Air 11-inch (M4)",
@@ -863,7 +868,8 @@ extension Device {
             waterResistanceDescription: "None",
             bluetoothVersion: "6.0",
             batteryCapacity: .init(milliampHours: 7606, wattHours: 28.93),
-            gpuCoreCount: 9
+            gpuCoreCount: 9,
+            cpuCoreConfigurations: [.init(performance: 3, efficiency: 5)]
         ),
         .init(
             name: "iPad Air 13-inch (M4)",
@@ -886,7 +892,8 @@ extension Device {
             waterResistanceDescription: "None",
             bluetoothVersion: "6.0",
             batteryCapacity: .init(milliampHours: 9705, wattHours: 36.59),
-            gpuCoreCount: 9
+            gpuCoreCount: 9,
+            cpuCoreConfigurations: [.init(performance: 3, efficiency: 5)]
         ),
         .init(
             name: "iPad mini (A20 Pro)",
@@ -916,7 +923,8 @@ extension Device {
             ],
             neuralEngineCoresByStorage: [128: 16, 256: 16, 512: 32],
             neuralEngineCoresByCPUCores: [5: 16, 6: 32],
-            gpuCoreCount: 7
+            gpuCoreCount: 7,
+            cpuCoreConfigurations: [.init(super: 2, efficiency: 3), .init(super: 2, efficiency: 4)]
         )
     ]
 }

@@ -32,6 +32,8 @@ public struct DeviceDefinition: Hashable, Sendable {
     public let neuralEngineCoresByCPUCores: [Int: Int]
     /// GPU cores of this model, nil when not catalogued
     public let gpuCoreCount: Int?
+    /// CPU cores of every configuration this model ships in, empty when not catalogued
+    public let cpuCoreConfigurations: [CPUCores]
     /// Nominal catalogue voltage text, not a live reading
     public let voltage: String?
     /// Built-in pixel displays, empty when inapplicable and nil when not catalogued
@@ -66,7 +68,8 @@ public struct DeviceDefinition: Hashable, Sendable {
         neuralEngineCoreCount: Int? = nil,
         neuralEngineCoresByStorage: [Int: Int] = [:],
         neuralEngineCoresByCPUCores: [Int: Int] = [:],
-        gpuCoreCount: Int? = nil
+        gpuCoreCount: Int? = nil,
+        cpuCoreConfigurations: [CPUCores]? = nil
     ) {
         self.waterResistance = waterResistance
         self.waterResistanceDescription = waterResistanceDescription
@@ -77,6 +80,7 @@ public struct DeviceDefinition: Hashable, Sendable {
         self.neuralEngineCoresByStorage = neuralEngineCoresByStorage
         self.neuralEngineCoresByCPUCores = neuralEngineCoresByCPUCores
         self.gpuCoreCount = gpuCoreCount ?? cpu?.gpuCoreCount
+        self.cpuCoreConfigurations = cpuCoreConfigurations ?? cpu?.cores.map { [$0] } ?? []
         self.modelNumbers = modelNumbers
         self.batteryCapacity = batteryCapacity
         self.eSIMOnlyBatteryCapacity = eSIMOnlyBatteryCapacity

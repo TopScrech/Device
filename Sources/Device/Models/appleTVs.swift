@@ -57,7 +57,8 @@ extension Device {
             waterResistance: "None",
             waterResistanceDescription: "None",
             bluetoothVersion: "5.0",
-            gpuCoreCount: 5
+            gpuCoreCount: 5,
+            cpuCoreConfigurations: [.init(performance: 2, efficiency: 3)]
         )
     ]
 }

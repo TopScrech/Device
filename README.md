@@ -137,6 +137,7 @@ Device.current.cpu?.memoryType
 Device.current.cpu?.neuralEngineTOPS
 Device.current.neuralEngineCores() // Exact count for the running device
 Device.current.cpu?.hasNeuralAccelerators // Built into every GPU core, separate from the Neural Engine
+Device.current.cpuCores // Super, performance and efficiency cores, nil when unknown or of a single type
 Device.current.gpuCoreCount // nil when not catalogued
 Device.current.cpu?.l1DataCache
 Device.current.cpu?.l1InstructionCache
