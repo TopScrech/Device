@@ -537,7 +537,8 @@ extension Device {
             waterResistanceDescription: "Up to 30 minutes and 6m deep",
             bluetoothVersion: "5.0",
             batteryCapacity: .init(milliampHours: 3227, wattHours: 12.41),
-            eSIMOnlyModelNumbers: []
+            eSIMOnlyModelNumbers: [],
+            gpuCoreCount: 4
         ),
         .init(
             name: "iPhone 13 mini",
@@ -555,7 +556,8 @@ extension Device {
             waterResistanceDescription: "Up to 30 minutes and 6m deep",
             bluetoothVersion: "5.0",
             batteryCapacity: .init(milliampHours: 2406, wattHours: 9.34),
-            eSIMOnlyModelNumbers: []
+            eSIMOnlyModelNumbers: [],
+            gpuCoreCount: 4
         ),
         .init(
             name: "iPhone 13 Pro",
@@ -574,7 +576,8 @@ extension Device {
             waterResistanceDescription: "Up to 30 minutes and 6m deep",
             bluetoothVersion: "5.0",
             batteryCapacity: .init(milliampHours: 3095, wattHours: 11.97),
-            eSIMOnlyModelNumbers: []
+            eSIMOnlyModelNumbers: [],
+            gpuCoreCount: 5
         ),
         .init(
             name: "iPhone 13 Pro Max",
@@ -592,7 +595,8 @@ extension Device {
             waterResistanceDescription: "Up to 30 minutes and 6m deep",
             bluetoothVersion: "5.0",
             batteryCapacity: .init(milliampHours: 4352, wattHours: 16.75),
-            eSIMOnlyModelNumbers: []
+            eSIMOnlyModelNumbers: [],
+            gpuCoreCount: 5
         ),
         .init(
             name: "iPhone SE (3rd generation)",
@@ -611,7 +615,8 @@ extension Device {
             waterResistanceDescription: "Up to 30 minutes and 1 meter deep",
             bluetoothVersion: "5.0",
             batteryCapacity: .init(milliampHours: 2018, wattHours: 7.82),
-            eSIMOnlyModelNumbers: []
+            eSIMOnlyModelNumbers: [],
+            gpuCoreCount: 4
         ),
         .init(
             name: "iPhone 14",
@@ -630,7 +635,8 @@ extension Device {
             waterResistanceDescription: "Up to 30 minutes and 6m deep",
             bluetoothVersion: "5.3",
             batteryCapacity: .init(milliampHours: 3279, wattHours: 12.68),
-            eSIMOnlyModelNumbers: ["A2649"]
+            eSIMOnlyModelNumbers: ["A2649"],
+            gpuCoreCount: 5
         ),
         .init(
             name: "iPhone 14 Plus",
@@ -649,7 +655,8 @@ extension Device {
             waterResistanceDescription: "Up to 30 minutes and 6m deep",
             bluetoothVersion: "5.3",
             batteryCapacity: .init(milliampHours: 4325, wattHours: 16.68),
-            eSIMOnlyModelNumbers: ["A2632"]
+            eSIMOnlyModelNumbers: ["A2632"],
+            gpuCoreCount: 5
         ),
         .init(
             name: "iPhone 14 Pro",
@@ -668,7 +675,8 @@ extension Device {
             waterResistanceDescription: "Up to 30 minutes and 6m deep",
             bluetoothVersion: "5.3",
             batteryCapacity: .init(milliampHours: 3200, wattHours: 12.38),
-            eSIMOnlyModelNumbers: ["A2650"]
+            eSIMOnlyModelNumbers: ["A2650"],
+            gpuCoreCount: 5
         ),
         .init(
             name: "iPhone 14 Pro Max",
@@ -687,7 +695,8 @@ extension Device {
             waterResistanceDescription: "Up to 30 minutes and 6m deep",
             bluetoothVersion: "5.3",
             batteryCapacity: .init(milliampHours: 4323, wattHours: 16.68),
-            eSIMOnlyModelNumbers: ["A2651"]
+            eSIMOnlyModelNumbers: ["A2651"],
+            gpuCoreCount: 5
         ),
         .init(
             name: "iPhone 15",
@@ -705,7 +714,8 @@ extension Device {
             waterResistanceDescription: "Up to 30 minutes and 6m deep",
             bluetoothVersion: "5.3",
             batteryCapacity: .init(milliampHours: 3349, wattHours: 12.98),
-            eSIMOnlyModelNumbers: ["A2846"]
+            eSIMOnlyModelNumbers: ["A2846"],
+            gpuCoreCount: 5
         ),
         .init(
             name: "iPhone 15 Plus",
@@ -723,7 +733,8 @@ extension Device {
             waterResistanceDescription: "Up to 30 minutes and 6m deep",
             bluetoothVersion: "5.3",
             batteryCapacity: .init(milliampHours: 4383, wattHours: 16.95),
-            eSIMOnlyModelNumbers: ["A2847"]
+            eSIMOnlyModelNumbers: ["A2847"],
+            gpuCoreCount: 5
         ),
         .init(
             name: "iPhone 15 Pro",
@@ -741,7 +752,8 @@ extension Device {
             waterResistanceDescription: "Up to 30 minutes and 6m deep",
             bluetoothVersion: "5.3",
             batteryCapacity: .init(milliampHours: 3274, wattHours: 12.7),
-            eSIMOnlyModelNumbers: ["A2848"]
+            eSIMOnlyModelNumbers: ["A2848"],
+            gpuCoreCount: 6
         ),
         .init(
             name: "iPhone 15 Pro Max",
@@ -759,7 +771,8 @@ extension Device {
             waterResistanceDescription: "Up to 30 minutes and 6m deep",
             bluetoothVersion: "5.3",
             batteryCapacity: .init(milliampHours: 4422, wattHours: 17.11),
-            eSIMOnlyModelNumbers: ["A2849"]
+            eSIMOnlyModelNumbers: ["A2849"],
+            gpuCoreCount: 6
         ),
         .init(
             name: "iPhone 16",
@@ -777,7 +790,8 @@ extension Device {
             waterResistanceDescription: "Up to 30 minutes and 6m deep",
             bluetoothVersion: "5.3",
             batteryCapacity: .init(milliampHours: 3561, wattHours: 13.7),
-            eSIMOnlyModelNumbers: ["A3081"]
+            eSIMOnlyModelNumbers: ["A3081"],
+            gpuCoreCount: 5
         ),
         .init(
             name: "iPhone 16 Plus",
@@ -795,7 +809,8 @@ extension Device {
             waterResistanceDescription: "Up to 30 minutes and 6m deep",
             bluetoothVersion: "5.3",
             batteryCapacity: .init(milliampHours: 4674, wattHours: 18),
-            eSIMOnlyModelNumbers: ["A3082"]
+            eSIMOnlyModelNumbers: ["A3082"],
+            gpuCoreCount: 5
         ),
         .init(
             name: "iPhone 16 Pro",
@@ -813,7 +828,8 @@ extension Device {
             waterResistanceDescription: "Up to 30 minutes and 6m deep",
             bluetoothVersion: "5.3",
             batteryCapacity: .init(milliampHours: 3582, wattHours: 13.8),
-            eSIMOnlyModelNumbers: ["A3083"]
+            eSIMOnlyModelNumbers: ["A3083"],
+            gpuCoreCount: 6
         ),
         .init(
             name: "iPhone 16 Pro Max",
@@ -831,7 +847,8 @@ extension Device {
             waterResistanceDescription: "Up to 30 minutes and 6m deep",
             bluetoothVersion: "5.3",
             batteryCapacity: .init(milliampHours: 4685, wattHours: 18),
-            eSIMOnlyModelNumbers: ["A3084"]
+            eSIMOnlyModelNumbers: ["A3084"],
+            gpuCoreCount: 6
         ),
         .init(
             name: "iPhone 16e",
@@ -849,7 +866,8 @@ extension Device {
             waterResistanceDescription: "None",
             bluetoothVersion: "5.3",
             batteryCapacity: .init(milliampHours: 4005),
-            eSIMOnlyModelNumbers: ["A3212"]
+            eSIMOnlyModelNumbers: ["A3212"],
+            gpuCoreCount: 4
         ),
         .init(
             name: "iPhone 17",

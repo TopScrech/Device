@@ -76,7 +76,7 @@ public struct DeviceDefinition: Hashable, Sendable {
         self.neuralEngineCoreCount = neuralEngineCoreCount
         self.neuralEngineCoresByStorage = neuralEngineCoresByStorage
         self.neuralEngineCoresByCPUCores = neuralEngineCoresByCPUCores
-        self.gpuCoreCount = gpuCoreCount
+        self.gpuCoreCount = gpuCoreCount ?? cpu?.gpuCoreCount
         self.modelNumbers = modelNumbers
         self.batteryCapacity = batteryCapacity
         self.eSIMOnlyBatteryCapacity = eSIMOnlyBatteryCapacity

@@ -56,7 +56,8 @@ extension Device {
             wifiVersion: "Wi-Fi 6 (802.11ax)",
             waterResistance: "None",
             waterResistanceDescription: "None",
-            bluetoothVersion: "5.0"
+            bluetoothVersion: "5.0",
+            gpuCoreCount: 5
         )
     ]
 }
