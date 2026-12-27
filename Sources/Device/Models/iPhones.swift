@@ -867,7 +867,8 @@ extension Device {
             waterResistanceDescription: "Up to 30 minutes and 6m deep",
             bluetoothVersion: "6.0",
             batteryCapacity: .init(milliampHours: 3692),
-            eSIMOnlyModelNumbers: ["A3258", "A3519"]
+            eSIMOnlyModelNumbers: ["A3258", "A3519"],
+            neuralAcceleratorCount: 5
         ),
         .init(
             name: "iPhone Air",
@@ -885,7 +886,8 @@ extension Device {
             waterResistanceDescription: "Up to 30 minutes and 6m deep",
             bluetoothVersion: "6.0",
             batteryCapacity: .init(milliampHours: 3149),
-            eSIMOnlyModelNumbers: ["A3260", "A3516", "A3517", "A3518"]
+            eSIMOnlyModelNumbers: ["A3260", "A3516", "A3517", "A3518"],
+            neuralAcceleratorCount: 5
         ),
         .init(
             name: "iPhone 17 Pro",
@@ -904,7 +906,8 @@ extension Device {
             bluetoothVersion: "6.0",
             batteryCapacity: .init(milliampHours: 3998),
             eSIMOnlyBatteryCapacity: .init(milliampHours: 4252),
-            eSIMOnlyModelNumbers: ["A3256", "A3522"]
+            eSIMOnlyModelNumbers: ["A3256", "A3522"],
+            neuralAcceleratorCount: 6
         ),
         .init(
             name: "iPhone 17 Pro Max",
@@ -923,7 +926,8 @@ extension Device {
             bluetoothVersion: "6.0",
             batteryCapacity: .init(milliampHours: 4832),
             eSIMOnlyBatteryCapacity: .init(milliampHours: 5088),
-            eSIMOnlyModelNumbers: ["A3257", "A3525"]
+            eSIMOnlyModelNumbers: ["A3257", "A3525"],
+            neuralAcceleratorCount: 6
         ),
         .init(
             name: "iPhone 17e",
@@ -941,7 +945,8 @@ extension Device {
             waterResistanceDescription: "Up to 30 minutes and 6m deep",
             bluetoothVersion: "5.3",
             batteryCapacity: .init(milliampHours: 4005),
-            eSIMOnlyModelNumbers: ["A3575"]
+            eSIMOnlyModelNumbers: ["A3575"],
+            neuralAcceleratorCount: 4
         ),
         .init(
             name: "iPhone 18 Pro",
@@ -960,7 +965,8 @@ extension Device {
             bluetoothVersion: "6.0",
             batteryCapacity: .init(milliampHours: 4056),
             eSIMOnlyModelNumbers: ["A3472", "A3713"],
-            neuralEngineCoreCount: 32
+            neuralEngineCoreCount: 32,
+            neuralAcceleratorCount: 7
         ),
         .init(
             name: "iPhone 18 Pro Max",
@@ -979,7 +985,8 @@ extension Device {
             bluetoothVersion: "6.0",
             batteryCapacity: .init(milliampHours: 5391),
             eSIMOnlyModelNumbers: ["A3473", "A3716"],
-            neuralEngineCoreCount: 32
+            neuralEngineCoreCount: 32,
+            neuralAcceleratorCount: 7
         ),
         .init(
             name: "iPhone Duo",
@@ -1000,7 +1007,8 @@ extension Device {
             bluetoothVersion: "6.0",
             batteryCapacity: .init(batteryMilliampHours: [2962, 1921], batteryWattHours: [11.567, 7.506]),
             eSIMOnlyModelNumbers: ["A3447", "A3719", "A3720", "A3721"],
-            neuralEngineCoreCount: 32
+            neuralEngineCoreCount: 32,
+            neuralAcceleratorCount: 7
         )
     ]
 }
