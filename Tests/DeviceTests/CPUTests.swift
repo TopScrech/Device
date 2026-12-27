@@ -49,7 +49,28 @@ import Device
     #expect(CPU.a4.neuralEngineCores == nil)
     #expect(CPU.m1.neuralEngineCores == "16")
     #expect(CPU.m1.neuralEngineTOPS == "11")
-    #expect(CPU.m1Ultra.neuralEngineCores == nil)
+    #expect(CPU.m1Ultra.neuralEngineCores == "32")
+}
+
+@Test func neuralEngineCoversMacChips() {
+    #expect(CPU.m1Pro.neuralEngineTOPS == "11")
+    #expect(CPU.m1Ultra.neuralEngineTOPS == "22")
+    #expect(CPU.m2Max.neuralEngineTOPS == "15.8")
+    #expect(CPU.m2Ultra.neuralEngineTOPS == "31.6")
+    #expect(CPU.m3Pro.neuralEngineTOPS == "18")
+    #expect(CPU.m4Max.neuralEngineTOPS == "38")
+    #expect(CPU.m4Max.neuralEngineCores == "16")
+    #expect(CPU.m6.neuralEngineCores == "32")
+}
+
+@Test func neuralEngineTOPSMarksEstimates() {
+    #expect(CPU.a20Pro.neuralEngineTOPS == "~70 est. (32-core)")
+    #expect(CPU.m3Ultra.neuralEngineTOPS == "~36 est.")
+    #expect(CPU.m5.neuralEngineTOPS == nil)
+
+    for value in CPU.allCases.compactMap(\.neuralEngineTOPS) {
+        #expect(value.hasPrefix("~") == value.contains(" est."))
+    }
 }
 
 @Test func transistorCountsMarkEstimatesConsistently() {

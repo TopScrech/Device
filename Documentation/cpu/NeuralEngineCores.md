@@ -1,8 +1,8 @@
 # Neural Engine core count
 
-Catalogue snapshot: 2026-10-24
+Catalogue snapshot: 2026-12-27
 
-This reorganizes existing evidence, without a new accuracy audit or changes to runtime values
+Rows with an Apple newsroom or support link were checked on 2026-12-27, the rest reorganize existing evidence without a new accuracy audit
 
 Original file-level references: [lowendmac.com 1](https://lowendmac.com)<br>[apple.fandom.com 2](https://apple.fandom.com)
 
@@ -19,25 +19,25 @@ File-level references are preserved without claiming they establish every chip v
 | Intel Core i7 | Not catalogued | No recorded source | Not mapped or not applicable; nil does not distinguish these states |
 | Intel | Not catalogued | No recorded source | Not mapped or not applicable; nil does not distinguish these states |
 | M1 | 16 | No chip-specific citation recorded |  |
-| M1 Pro | Not catalogued | No recorded source | Not mapped or not applicable; nil does not distinguish these states |
-| M1 Max | Not catalogued | No recorded source | Not mapped or not applicable; nil does not distinguish these states |
-| M1 Ultra | Not catalogued | No recorded source | Not mapped or not applicable; nil does not distinguish these states |
+| M1 Pro | 16 | [Apple](https://www.apple.com/newsroom/2021/10/introducing-m1-pro-and-m1-max-the-most-powerful-chips-apple-has-ever-built/) |  |
+| M1 Max | 16 | [Apple](https://www.apple.com/newsroom/2021/10/introducing-m1-pro-and-m1-max-the-most-powerful-chips-apple-has-ever-built/) |  |
+| M1 Ultra | 32 | [Apple](https://www.apple.com/newsroom/2022/03/apple-unveils-m1-ultra-the-worlds-most-powerful-chip-for-a-personal-computer/) |  |
 | M2 | 16 | No chip-specific citation recorded |  |
-| M2 Pro | Not catalogued | No recorded source | Not mapped or not applicable; nil does not distinguish these states |
-| M2 Max | Not catalogued | No recorded source | Not mapped or not applicable; nil does not distinguish these states |
-| M2 Ultra | Not catalogued | No recorded source | Not mapped or not applicable; nil does not distinguish these states |
+| M2 Pro | 16 | [Apple](https://www.apple.com/newsroom/2023/01/apple-unveils-m2-pro-and-m2-max-next-generation-chips-for-next-level-workflows/) |  |
+| M2 Max | 16 | [Apple](https://www.apple.com/newsroom/2023/01/apple-unveils-m2-pro-and-m2-max-next-generation-chips-for-next-level-workflows/) |  |
+| M2 Ultra | 32 | [Apple](https://www.apple.com/newsroom/2023/06/apple-introduces-m2-ultra/) |  |
 | M3 | 16 | No chip-specific citation recorded |  |
-| M3 Pro | Not catalogued | No recorded source | Not mapped or not applicable; nil does not distinguish these states |
-| M3 Max | Not catalogued | No recorded source | Not mapped or not applicable; nil does not distinguish these states |
-| M3 Ultra | Not catalogued | No recorded source | Not mapped or not applicable; nil does not distinguish these states |
+| M3 Pro | 16 | [Apple](https://support.apple.com/en-us/117737) |  |
+| M3 Max | 16 | [Apple](https://support.apple.com/en-us/117737) |  |
+| M3 Ultra | 32 | [Apple](https://www.apple.com/newsroom/2025/03/apple-reveals-m3-ultra-taking-apple-silicon-to-a-new-extreme/) |  |
 | M4 | 16 | No chip-specific citation recorded |  |
-| M4 Pro | Not catalogued | No recorded source | Not mapped or not applicable; nil does not distinguish these states |
-| M4 Max | Not catalogued | No recorded source | Not mapped or not applicable; nil does not distinguish these states |
+| M4 Pro | 16 | [Apple](https://support.apple.com/en-us/121554) |  |
+| M4 Max | 16 | [Apple](https://support.apple.com/en-us/121554) |  |
 | M5 | 16 | No chip-specific citation recorded |  |
-| M5 Pro | Not catalogued | No recorded source | Not mapped or not applicable; nil does not distinguish these states |
-| M5 Max | Not catalogued | No recorded source | Not mapped or not applicable; nil does not distinguish these states |
-| M5 Ultra | Not catalogued | No recorded source | Not mapped or not applicable; nil does not distinguish these states |
-| M6 | Not catalogued | No recorded source | Not mapped or not applicable; nil does not distinguish these states |
+| M5 Pro | 16 | [Apple](https://support.apple.com/en-us/126319) |  |
+| M5 Max | 16 | [Apple](https://support.apple.com/en-us/126319) |  |
+| M5 Ultra | 32 | [Apple](https://www.apple.com/newsroom/2026/08/apple-introduces-m6-and-m5-ultra-for-a-big-leap-in-performance-and-ai-compute/) |  |
+| M6 | 32 | [Apple](https://www.apple.com/newsroom/2026/08/apple-introduces-m6-and-m5-ultra-for-a-big-leap-in-performance-and-ai-compute/) | Dual 16-core engines |
 | Samsung S5L8900 | Not catalogued | No recorded source | Not mapped or not applicable; nil does not distinguish these states |
 | Samsung S5L8720 | Not catalogued | No recorded source | Not mapped or not applicable; nil does not distinguish these states |
 | Samsung S5L8922 | Not catalogued | No recorded source | Not mapped or not applicable; nil does not distinguish these states |
